@@ -1,0 +1,26 @@
+{
+  "name": "combatreader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CombatReader - AI-powered WarcraftLogs combat analysis using top runs and WoW sims.",
+  "scripts": {
+    "build:functions": "npm --prefix functions run build",
+    "build:web": "npm --prefix web run build",
+    "build": "npm run build:functions && npm run build:web",
+    "test:functions": "npm --prefix functions test",
+    "test:web": "npm --prefix web test",
+    "lint": "eslint .",
+    "serve": "concurrently \"npm --prefix functions run serve\" \"npm --prefix web run dev\"",
+    "deploy": "firebase deploy"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "concurrently": "^9.1.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
